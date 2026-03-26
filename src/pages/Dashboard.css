@@ -1,0 +1,25 @@
+body {
+    margin:0;
+    background: #f5f6f8;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 5px;
+}
+
+.title {
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    color: #555;
+}
